@@ -1,6 +1,6 @@
 ## Project Name
--nginx-practical
+- nginx-practical
 
 
 ## Purpose
--learn how nginx works
+- learn how nginx works
